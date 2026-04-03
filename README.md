@@ -1,2 +1,13 @@
-# snyk-node-vuln-demo1
-A tiny Node/Express app with intentionally old dependencies.
+{
+  "name": "snyk-node-vuln-demo",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.17.1",
+    "lodash": "4.17.15",
+    "jsonwebtoken": "8.5.1"
+  }
+}
